@@ -34,7 +34,7 @@
   --forest:#151515;--forest2:light-dark(#f1ece4,#1c1c1c);--cedar:#F5831F;--amber:#F5831F;--line:light-dark(#ddd6cb,#333);--card:light-dark(#ffffff,#1f1f1f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Anton,Oswald,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.08;margin:0;text-wrap:balance}
 h3{font-family:Oswald,sans-serif;font-weight:600;letter-spacing:.02em}
@@ -59,16 +59,16 @@ a{color:inherit}
 
 <style>
 .top{position:sticky;top:0;z-index:20;background:var(--forest);color:#fff;border-bottom:3px solid var(--amber)}
-.top .wrap{display:flex;align-items:center;gap:20px;height:64px;padding:0 max(5vw,18px);max-width:none}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 22px Anton,Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.top .wrap{display:flex;align-items:center;gap:20px;height:88px;padding:0 max(5vw,18px);max-width:none}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none;font:400 24px Anton,Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
 .nav{display:flex;gap:22px;margin-left:auto}.nav a{text-decoration:none;font:500 16px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#dcd6cc}.nav a:hover{color:var(--amber)}.nav a:hover{color:#fff}
 .top .btn{min-height:42px;padding:0 16px;font-size:16px;white-space:nowrap}
 @media(max-width:1000px){.nav{display:none}.top .btn{margin-left:auto}}
-@media(max-width:520px){.logo span{display:none}.logo img{width:50px;height:50px}}
+@media(max-width:520px){.logo span{display:none}.logo img{width:64px;height:64px}.top .wrap{height:76px}}
 </style>
 <header class="top"><div class="wrap">
   <a class="logo" href="#top" aria-label="Evergreen Deck Design home">
-    <img src="logo-192.png" width="46" height="46" alt="">
+    <img src="logo-512.png" width="76" height="76" alt="">
     <span>Evergreen Deck Design</span></a>
   <nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#mountain">Mountain decks</a><a href="#work">Our work</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
   <a class="btn amber" href="#estimate">Free estimate</a>
